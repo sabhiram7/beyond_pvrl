@@ -1,0 +1,2 @@
+# DeepSeek-Prover-V2-7B (non-CoT) on its own screened hard set, seed 0, for a 1x box
+hard_dsp_s0  common/configs/grpo_hard_dsp.json  seed=0

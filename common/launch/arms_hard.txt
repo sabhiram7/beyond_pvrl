@@ -1,0 +1,3 @@
+# Two seeds of GRPO on the hard set, one per GPU. See research/hard_training_plan.md.
+hard_s0  common/configs/grpo_hard.json  seed=0
+hard_s1  common/configs/grpo_hard.json  seed=1

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Run outputs (weights, samples and logs live on the training machine, never in git)
+runs/
+outputs/
+logs/
+*.safetensors
+*.bin
+*.pt
+*.jsonl.gz
+
+# Third-party papers: cited in the README, not redistributed
+papers/
+
+# Private working files: agent instructions, personal cloud tooling, internal notes and drafts
+AGENTS.md
+CLAUDE.md
+tools/
+research/
+ARL_code_guide.md
+ARL_report_pass1.md

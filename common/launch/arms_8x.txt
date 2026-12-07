@@ -1,0 +1,11 @@
+# One arm per GPU, in GPU order: <name> <config.json> [key=json overrides, no spaces inside a value].
+# ${VAR}s are expanded by window_8x.sh from the environment; method configs are set once the fork code
+# lands (OURS_CFG, OURS_SET, RANDFORK_CFG, RANDFORK_SET, TOKMATCH_SET). Ranked by value: lower GPU = more important.
+pvrl_s0      common/configs/pvrl.json  seed=0 lora_targets=${LORA_ALL} lr=1e-4
+grpo_s0      common/configs/grpo.json  seed=0 lora_targets=${LORA_ALL} lr=1e-4
+ours_s0      ${OURS_CFG}               seed=0 lora_targets=${LORA_ALL} ${OURS_SET}
+randfork_s0  ${RANDFORK_CFG}             seed=0 lora_targets=${LORA_ALL} ${RANDFORK_SET}
+grpotok_s0   common/configs/grpo.json  seed=0 lora_targets=${LORA_ALL} lr=1e-4 ${TOKMATCH_SET}
+ours_s1      ${OURS_CFG}               seed=1 lora_targets=${LORA_ALL} ${OURS_SET}
+pvrl_s1      common/configs/pvrl.json  seed=1 lora_targets=${LORA_ALL} lr=1e-4
+grpo_s1      common/configs/grpo.json  seed=1 lora_targets=${LORA_ALL} lr=1e-4

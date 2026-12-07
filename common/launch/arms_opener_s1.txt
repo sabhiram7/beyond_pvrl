@@ -1,0 +1,2 @@
+# opener exploration: rare-arm settings (G=32 x 3), half of each group forced to start from an opener-test opener
+opener_s1  common/configs/grpo_opener.json  seed=1

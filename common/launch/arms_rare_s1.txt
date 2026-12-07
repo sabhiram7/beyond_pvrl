@@ -1,0 +1,2 @@
+# rare-range arm: G=32 on STP prompts with 1-2 passes in 33 pooled samples
+rare_s1  common/configs/grpo_rare.json  seed=1

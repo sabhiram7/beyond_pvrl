@@ -1,0 +1,2 @@
+# seed 1 alone, for a 1x box
+hard_s1  common/configs/grpo_hard.json  seed=1

@@ -1,0 +1,1 @@
+{"run_dir": "/data/runs/pvrl_s0", "credit": "pvrl.credit:factory", "credit_args": {}, "seed": 0, "lora_targets": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"], "lr": 0.0001}

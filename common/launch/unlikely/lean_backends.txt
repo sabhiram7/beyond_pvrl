@@ -1,0 +1,2 @@
+127.0.0.1:50062 6  # vivi pool :50061 (16 workers, shared with ttrl/dsp)
+127.0.0.1:50063 7  # arl-cpu2 pool :50051 (40 workers, shared)
